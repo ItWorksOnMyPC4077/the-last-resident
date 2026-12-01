@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11120f">
+  <title>آخرین ساکن | The Last Resident</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <div class="section-heading"><div><span class="eyebrow">BLACKWOOD ESTATE · 1998</span><h1>بعضی درها، باید بسته می‌ماندند.</h1></div><span class="edition">REAL 3D · FIXED CAMERA <span>·</span> SURVIVAL HORROR</span></div>
+    <section class="game-layout" aria-label="بازی آخرین ساکن">
+      <div class="game-column">
+        <div class="viewport" id="viewport">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="آخرین ساکن"><span class="brand-mark">R<span>Ⅰ</span></span><span>THE LAST RESIDENT<small>A PIXEL SURVIVAL HORROR</small></span></a>
+    <div class="chapter"><span class="live-dot"></span> پروندهٔ ۰۱ <span class="divider">/</span> عمارت بلک‌وود</div>
+    <nav><button id="inventory-button" title="موجودی و سلامتی — I">موجودی و سلامتی <kbd>I</kbd></button><button id="map-button" title="نقشه — M">نقشه <kbd>M</kbd></button><button id="journal-button" title="یادداشت‌ها — J">یادداشت‌ها <kbd>J</kbd></button><button id="sound-button" aria-label="روشن یا خاموش کردن صدا">صدا: روشن</button><button id="pause-button" aria-label="توقف بازی">Ⅱ</button></nav>
+  </header>
+          <canvas id="game" width="640" height="400" tabindex="0" aria-label="محیط بازی؛ حرکت با WASD، شلیک با Space و تعامل با E"></canvas>
+          <div class="scene-top"><span class="room-label"><i></i><span id="room-name">سرسرای عمارت</span></span><span class="camera-label" id="camera-label">CAM 01 / FOYER</span></div>
+          <div class="screen-grain"></div><div class="scanlines"></div>
+          <div class="interaction" id="interaction" hidden><kbd>E</kbd><span></span></div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+          <div class="intro" id="intro">
+            <nav class="language-picker" aria-label="انتخاب زبان بازی" dir="ltr">
+              <a href="?lang=fa" data-language="fa" lang="fa">فارسی</a>
+              <a href="?lang=en" data-language="en" lang="en">English</a>
+            </nav>
+            <div class="intro-inner"><div class="intro-kicker"><span></span> پروندهٔ سپیده · یک پیام کمک، یک شاهد زنده</div><div class="game-title" dir="ltr">THE LAST<br><span>RESIDENT</span><b>Ⅰ</b></div><p>تو آرمان راد، امدادگر گروه جست‌وجو هستی.<br>«عمارت بلک‌وود… هنوز یکی زنده است.»<br>پیام لیلا تو را به اینجا کشاند. حالا درِ قرنطینه پشت سرت بسته شده.<br>حقیقت را پیدا کن. کسی را جا نگذار.</p><button id="start-button" class="primary">وارد عمارت شو <span>←</span></button><button id="continue-button" class="continue" hidden>ادامهٔ آخرین ذخیره</button><div class="intro-meta">E: گفت‌وگو با شخصیت‌ها <span>·</span> J: پروندهٔ داستان</div></div><span class="intro-side">BRING SOMEONE BACK.</span>
+          </div>
+<div class="status-screen" id="status-screen" hidden role="dialog" aria-modal="true" aria-labelledby="status-title"><div class="status-shell"><header class="status-header"><div><span class="eyebrow">PERSONAL STATUS / BLACKWOOD</span><h2 id="status-title">موجودی و وضعیت سلامتی</h2></div><button id="close-inventory" class="status-back">بازگشت به بازی · Esc</button></header>        <div class="hud">
+          <div class="health-block"><div class="hud-label">وضعیت حیاتی <span id="health-status">پایدار</span></div><div class="health-row"><svg viewBox="0 0 110 30" class="pulse" aria-hidden="true"><path d="M0 16H22L27 12L32 19L39 15H46L51 3L57 28L64 10L70 16H110"/></svg><div class="health-track"><div id="health-fill"></div></div><strong id="health-value">100</strong></div></div>
+          <div class="ammo-block"><span class="weapon-icon">⌁</span><div><div class="hud-label">تپانچه <span>9MM</span></div><div class="ammo"><strong id="ammo">07</strong><span>/ <span id="reserve">21</span></span><kbd>R</kbd></div></div></div>
+          <div class="puzzle-count"><span class="hud-label">قفل‌های عمارت</span><div><i id="seal-0"></i><i id="seal-1"></i><i id="seal-2"></i><span id="seal-count">۰ / ۳</span></div></div>
+        </div>      <aside class="sidebar">
+        <div class="file-label"><span>FIELD NOTES</span><span>№ 001</span></div>
+        <div class="objective-title"><span class="small-cross">✛</span><h2>تا سپیده‌دم زنده بمان</h2></div><p class="objective-description">راز عمارت را پیدا کن. برق را برگردان و راهی به بیرون باز کن.</p>
+        <ol class="objectives"><li id="objective-0" class="active"><span class="step">01</span><div><h3>راز کتابخانه</h3><p>کتاب‌ها چیزی را پنهان کرده‌اند.</p></div><span class="check">↗</span></li><li id="objective-1"><span class="step">02</span><div><h3>زمانِ متوقف‌شده</h3><p>ساعت اتاق مطالعه را بیدار کن.</p></div><span class="check">◇</span></li><li id="objective-2"><span class="step">03</span><div><h3>آخرین روشنایی</h3><p>برقِ در خروجی را وصل کن.</p></div><span class="check">◇</span></li></ol>
+        <p id="wing-progress" class="clue" aria-live="polite"></p><div class="inventory-heading"><h3>همراه تو</h3><span>INVENTORY</span></div><div class="inventory" id="inventory"><div class="item-slot equipped"><span>⌁</span><small>تپانچه</small></div><button class="item-slot" id="heal-button" title="استفاده از دارو — H"><span>✚</span><small>دارو <b id="medkits">۲</b></small></button><div class="item-slot" id="key-slot"><span>·</span><small>خالی</small></div><div class="item-slot" id="fuse-slot"><span>·</span><small>خالی</small></div></div>
+        <div class="note-card"><span>یادداشتِ پیدا‌شده</span><p id="sidebar-note">«اگر این را می‌خوانی، به صدای قدم‌ها اعتماد نکن. من تنها کسی بودم که اینجا زندگی می‌کرد.»</p><small>— دفتر نگهبان</small></div><div class="save-status" id="save-status"><i></i> ذخیرهٔ خودکار هنگام عبور از درها</div>
+      </aside>    <footer><span class="controls-title">راهنمای بقا</span><div><kbd>W A S D</kbd><span>حرکت</span></div><div><kbd>SHIFT</kbd><span>نشانه‌گیری</span></div><div><kbd>SPACE</kbd><span>شلیک</span></div><div><kbd>E</kbd><span>تعامل / در</span></div><div><kbd>R</kbd><span>خشاب</span></div><div><kbd>H</kbd><span>درمان</span></div><span class="footer-end">هر گلوله مهم است.</span></footer></div></div>
+    <div class="touch-controls" aria-label="کنترل لمسی"><div class="dpad"><button data-key="ArrowUp" aria-label="بالا">↑</button><button data-key="ArrowLeft" aria-label="چپ">←</button><button data-key="ArrowDown" aria-label="پایین">↓</button><button data-key="ArrowRight" aria-label="راست">→</button></div><div class="touch-actions"><button data-action="heal">✚</button><button data-action="reload">R</button><button data-action="interact">E</button><button data-key="Space" class="shoot-touch">شلیک</button></div></div>
+          <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="close-modal" id="close-modal" aria-label="بستن">×</button><span class="eyebrow" id="modal-eyebrow">BLACKWOOD ARCHIVES</span><h2 id="modal-title"></h2><div id="modal-content"></div></section></div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+  <script src="language.js"></script>
+  <script src="expansion.js"></script>
+  <script src="story.js"></script>
+  <script src="graphics.js"></script>
+  <script src="renderer3d.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

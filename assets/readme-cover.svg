@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img" aria-labelledby="title">
+  <title id="title">The Last Resident — Blackwood Estate, 1998</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#0a100e"/><stop offset="1" stop-color="#24302b"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4" stroke="#070b09" opacity=".48"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="310" rx="10" fill="url(#night)" stroke="#655e46"/>
+  <path fill="#27342d" d="M510 228h449v60H510z"/>
+  <circle cx="789" cy="89" r="57" fill="#b7b28e" opacity=".62"/>
+  <path fill="#141c18" stroke="#36473b" stroke-width="3" d="M543 239v-65h28v-20h47v-32l25-29 25 29v28h16v-43l57-56 57 56v42h18v-25l24-28 24 28v45h35v70z"/>
+  <path fill="#0d1310" d="M715 239v-50h50v50zm-20-123 46-48 47 48z"/>
+  <path fill="#bca469" d="M735 124h12v28h-12zm-96 9h8v15h-8zm198 10h8v17h-8zm-227 47h10v15h-10zm216-1h10v15h-10zm-140-22h11v17h-11z"/>
+  <path d="m740 247-35 41m39-41 56 41M532 251h410m-411 14h419" stroke="#72705a" opacity=".4"/>
+  <rect x="20" y="20" width="920" height="272" fill="url(#scan)"/>
+  <path fill="none" stroke="#827758" d="M21 45V21h24m870 0h24v24m0 222v24h-24m-870 0H21v-24"/>
+  <g fill="#d3c7a1">
+    <text x="55" y="68" font-family="monospace" font-size="14" letter-spacing="4">BLACKWOOD ESTATE / 1998</text>
+    <text x="51" y="141" font-family="Georgia,serif" font-size="58">THE LAST</text>
+    <text x="51" y="211" fill="#eee3bf" font-family="Georgia,serif" font-size="79">RESIDENT</text>
+    <text x="55" y="258" font-family="monospace" font-size="13" letter-spacing="2">FIXED CAMERA · SURVIVAL HORROR</text>
+  </g>
+  <rect x="810" y="262" width="5" height="5" fill="#b9634c"/>
+  <text x="827" y="268" fill="#c0c4ab" font-family="monospace" font-size="11" letter-spacing="2">CAM 01</text>
+</svg>
